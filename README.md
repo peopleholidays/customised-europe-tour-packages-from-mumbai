@@ -14,6 +14,7 @@ Compare two ways to travel through Europe before you choose a route.
 |---|---|
 | [Europe van tours from Mumbai](guides/europe-van-tours.md) | Compare a private van with an escorted coach tour |
 | [Small group and private tours](guides/small-group-private-tours.md) | Compare transport, guide arrangements and group costs |
+| [Guaranteed group departures in 2027](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md) | Compare Europe tour dates from April to December and check joining arrangements |
 
 ## Europe holidays we plan
 

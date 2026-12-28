@@ -1,4 +1,4 @@
-# Small group and private tours
+# Private tours and small group holidays from Mumbai
 
 ## Does a small group mean we have the vehicle to ourselves?
 
@@ -19,6 +19,25 @@ Suppose a private vehicle costs ₹48,000 for a particular journey. This is an i
 Ask for a revised quotation at both group sizes. Keep per-person costs such as admission tickets separate from shared charges, and check whether fewer guests would allow a smaller vehicle with sufficient luggage room.
 
 For a Europe trip, compare the longest driving day and the luggage arrangement before choosing a vehicle.
+
+## Which parts of our trip need to be private?
+
+Splitting the itinerary into individual journeys can reveal where a private arrangement is worth the cost. For six relatives arriving on two flights, consider two small airport pickups on arrival and one van for the days everyone travels together.
+
+| Journey | Compare these options |
+|---|---|
+| Arrival | Two pickups or one vehicle with a wait between flights |
+| City visit | A shared walking tour or a private guide with a shorter route |
+| Change of hotel | A direct private transfer or a scenic stop with extra waiting time |
+| Final morning | One transfer for all or separate departures for different flights |
+
+### Ask for a like-for-like quote
+
+> We are six adults travelling together in Europe. Four arrive in the morning and two in the afternoon. Can you price separate pickups, then one vehicle with space for six large suitcases between cities? Please show guide charges and the daily hours included.
+
+Ask how a late arrival affects the waiting charge. Check what is included on a free day, especially if one couple plans a separate excursion.
+
+[Compare scheduled international tours](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md) · [Request a private itinerary](https://www.peopleholidays.in/contact-us)
 
 ---
 
