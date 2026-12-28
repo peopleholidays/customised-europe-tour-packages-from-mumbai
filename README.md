@@ -29,6 +29,10 @@ Compare two ways to travel through Europe before you choose a route.
 * Europe cruises in the Mediterranean and Greece
 * and more
 
+### How much time should we spend in Athens and Santorini?
+
+For a week in Greece, compare two bases with adding another island. Count the time from leaving one hotel to arriving at the next, including the journey to the port or airport. Our [Greece honeymoon guide](https://peopleholidaysmumbai.blogspot.com/2026/07/greece-santorini-honeymoon.html) explores what Athens, Santorini and Mykonos each bring to the trip.
+
 ## Customised Europe van tours
 
 People Holidays designs customised Europe van tours around your group and your travel dates. Tell us who is travelling and what you want to see and we plan the route and the stays with you.
