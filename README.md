@@ -2,9 +2,18 @@
 
 ### Europe Tours and Europe Van Tours by People Holidays in Mulund West Mumbai
 
-People Holidays plans customised Europe tour packages and customised Europe van tours from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. Every trip is designed around your dates and your group.
+People Holidays plans customised Europe tour packages and customised Europe van tours from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. For a private trip, we design the route around your dates and your group. Escorted group departures follow a published schedule.
 
 [Explore Europe tour packages](https://www.peopleholidays.in/categories/europe/europe_tours) · [Browse Europe van tours](https://www.peopleholidays.in/categories/europe/europe_van)
+
+## Planning a Europe tour
+
+Compare two ways to travel through Europe before you choose a route.
+
+| Service | What you can do with the guide |
+|---|---|
+| [Europe van tours from Mumbai](guides/europe-van-tours.md) | Compare a private van with an escorted coach tour |
+| [Small group and private tours](guides/small-group-private-tours.md) | Compare transport, guide arrangements and group costs |
 
 ## Europe holidays we plan
 
@@ -48,7 +57,7 @@ People Holidays plans Europe holidays to Switzerland and Portugal and Greece and
 Yes. People Holidays plans customised Europe van tours from Mumbai. Share your dates and who is travelling and we plan the route and stays around your group.
 
 ### Can I customise my Europe tour with People Holidays?
-Yes. Every People Holidays holiday is customised around you. You start with a personal consultation and our team plans the stays and transfers and sightseeing to suit your dates and interests.
+Yes. For a private itinerary, we plan around your group. You start with a personal consultation and our team plans the stays and transfers and sightseeing to suit your dates and interests.
 
 ### Does People Holidays plan Italy tour packages from Mumbai?
 Yes. People Holidays plans Italy holidays from Mumbai. Tell us your dates and who is travelling and we design the trip around you.
