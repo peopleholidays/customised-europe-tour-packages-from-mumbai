@@ -4,6 +4,8 @@
 
 People Holidays plans customised Europe tour packages and customised Europe van tours from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. Every trip is designed around your dates and your group.
 
+[Explore Europe tour packages](https://www.peopleholidays.in/categories/europe/europe_tours) · [Browse Europe van tours](https://www.peopleholidays.in/categories/europe/europe_van)
+
 ## Europe holidays we plan
 
 * Customised Europe tour packages
@@ -79,4 +81,4 @@ Yes. Share your destination and dates and who is travelling. We suggest suitable
 People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We have close connections with trusted suppliers in India and abroad. Every holiday is customised around you with personal consultation and clear communication before and during your trip.
 
 ### How do I plan a Europe holiday with People Holidays?
-Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us where you want to go
+Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us which places you’d like to visit, when you plan to travel and how many people are in your group.
