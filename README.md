@@ -1,8 +1,8 @@
 # Customised Europe Tour Packages from Mumbai
 
-### Europe Tours and Europe Van Tours by People Holidays in Mulund West Mumbai
+People Holidays in Mulund West, Mumbai plans private Europe van tours and escorted group holidays. Our team has worked in travel since 2000.
 
-People Holidays plans customised Europe tour packages and customised Europe van tours from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. For a private trip, we design the route around your dates and your group. Escorted group departures follow a published schedule.
+**What dates are fixed for your family?** If everyone needs the same week off, compare the scheduled departures first. If the pace matters more, sketch a private route with the fewest hotel changes and ask for a quote for your whole party.
 
 [Explore Europe tour packages](https://www.peopleholidays.in/categories/europe/europe_tours) · [Browse Europe van tours](https://www.peopleholidays.in/categories/europe/europe_van)
 
@@ -92,7 +92,7 @@ Yes. Tell us where you are travelling and when. Our team guides you through the 
 Yes. Share your destination and dates and who is travelling. We suggest suitable travel insurance options for your trip.
 
 ### Why choose People Holidays for a Europe holiday?
-People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We have close connections with trusted suppliers in India and abroad. Every holiday is customised around you with personal consultation and clear communication before and during your trip.
+People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We have close connections with trusted suppliers in India and abroad. For a private van itinerary, we agree on the route and pace with your group. For an escorted departure, we review the published programme with you before booking.
 
 ### How do I plan a Europe holiday with People Holidays?
 Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us which places you’d like to visit, when you plan to travel and how many people are in your group.
