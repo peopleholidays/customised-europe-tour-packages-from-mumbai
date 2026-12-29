@@ -39,6 +39,8 @@ Ask how a late arrival affects the waiting charge. Check what is included on a f
 
 [Compare scheduled international tours](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md) · [Request a private itinerary](https://www.peopleholidays.in/contact-us)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20small%20group%20and%20private%20tours.%20Could%20you%20compare%20shared%20and%20private%20transport%20for%20our%20route%3F) · Add your route, group size and travel dates.
+
 ---
 
 [Europe van tours from Mumbai](europe-van-tours.md)

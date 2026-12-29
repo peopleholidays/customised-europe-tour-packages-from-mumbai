@@ -61,6 +61,8 @@ Check the walk from the vehicle drop-off to the entrance, the steps between the 
 
 For a family with children and grandparents, try one shared outing in the morning, lunch near the hotel and an optional afternoon activity. Ask for the busiest day to be planned this way before you commit to the full route.
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20Europe%20van%20tours.%20Could%20you%20compare%20a%20private%20van%20with%20an%20escorted%20tour%20for%20my%20group%3F) · Add the travel month, number of passengers and places you want to visit.
+
 ---
 
 [Explore Europe van tours with People Holidays](https://www.peopleholidays.in/categories/europe/europe_van) · [Small group and private tours](small-group-private-tours.md)
