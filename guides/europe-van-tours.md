@@ -21,6 +21,12 @@ Start with the day that involves the most travel. For a family flying from Mumba
 
 Imagine six adults travelling from Venice to Milan with one suitcase each. Ask for the exact meeting point in Venice, how everyone and their bags will reach the van, and whether the final transfer in Milan is included. A vehicle with six passenger seats may still need a separate luggage arrangement. Include any folding wheelchair or stroller in the luggage count.
 
+### Does the van take us all the way to the sights?
+
+On the [Venice to Milan itinerary](https://www.peopleholidays.in/packages/venice-to-milan), the Venice visit includes a walking tour. Ask for a map of the walk from the drop-off point, the nearest place to take a break and the return meeting point. The itinerary also lists Lake Como and a gondola ride. Check which transfers are included, especially on the days you fly.
+
+Before booking, ask for a night-by-night list of hotels in Padua and Milan, the date of the lake excursion and the date of checkout. If your return flight leaves early, check the cost of a separate airport transfer.
+
 ## Sample Europe itineraries for 7 to 14 days
 
 These examples count arrival in Europe as day one and departure from Europe as the last day. Check your flights from Mumbai before counting the leave you need. The routes illustrate how to divide your nights. Dates, transport and availability are confirmed separately.
@@ -33,7 +39,7 @@ These examples count arrival in Europe as day one and departure from Europe as t
 | 12 days | Switzerland, Austria and Italy | Lucerne (3 nights) → Innsbruck (3 nights) → Venice (3 nights) → Milan (2 nights) |
 | 14 days | France, Switzerland, Austria and Italy | Paris (3 nights) → Lucerne (3 nights) → Innsbruck (2 nights) → Venice (3 nights) → Milan (2 nights) |
 
-**Prefer fewer hotel changes?** On the 10-day trip, try four nights in Lucerne, three in Milan and two in Venice. Compare the time you save by unpacking once less with the extra travel required for any day trips you still want to take.
+**Prefer fewer hotel changes?** On the 10-day trip, try four nights in Lucerne, three in Milan and two in Venice. Compare the time saved by one fewer hotel change with the extra travel required for any day trips you still want to take.
 
 ## How much does a private Europe van tour cost from India?
 
@@ -50,6 +56,12 @@ The price depends on your travel dates, group size, hotels, vehicle, flights and
 | **Average per traveller** | | |
 
 For six adults, divide each group total by six. If one option costs more, ask which extra visits, transfers or easier days the difference buys. If relatives join from abroad, compare the land arrangements first and add each household’s flights separately.
+
+### What if two people drop out?
+
+Ask for the same trip priced for six adults and for four. If the van and driver cost the same, each remaining traveller’s share of that charge rises by 50%. Hotel rooms, tickets and meals can change differently. Ask when the group size must be final and what happens to deposits if someone cancels.
+
+[Compare a private van with guaranteed departures](../README.md#two-europe-tours-starting-in-paris-on-7-may-2027)
 
 ## Can we arrange Indian vegetarian or Jain meals?
 
